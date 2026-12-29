@@ -1,0 +1,12 @@
+node_modules/
+live/
+demos/
+.wrangler/
+.dev.vars
+# Private business files. Do not add these while the repo is public.
+leads/
+CALL-SHEET.md
+GO-LIVE.md
+sites/
+sites.json
+photos/
