@@ -8,5 +8,6 @@ leads/
 CALL-SHEET.md
 GO-LIVE.md
 sites/
-sites.json
+sites*.json
+EMAILS.md
 photos/
